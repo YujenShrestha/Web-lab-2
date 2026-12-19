@@ -1,0 +1,115 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    margin: 0;
+}
+
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+}
+
+h2 {
+    color: navy;
+}
+
+.home {
+    text-align: center;
+}
+
+.home img {
+    width: 400px;
+    height: 250px;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+li {
+    margin: 8px;
+}
+
+
+.gallery {
+    display: flex;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 250px;
+    height: 170px;
+}
+
+
+video {
+    width: 400px;
+    margin: 10px;
+}
+
+audio {
+    margin: 10px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, textarea {
+    padding: 8px;
+}
+
+.choice {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: yellow;
+}
